@@ -40,8 +40,15 @@ h2{font:500 clamp(29px,6vw,43px) 'Playfair Display',serif;text-align:center;marg
 <div><span>✧</span> I promise to support you and respect you.</div><div><span>✧</span> I promise to listen to you, always.</div><div><span>✧</span> I promise to keep encouraging you to believe in yourself.</div><div><span>✧</span> I promise to believe in you, even on the days you find it difficult.</div></div></section>
 <section id="wish" class="section hidden"><div class="kicker">My wish for you</div><h2>May 2027 be gentle with you.</h2><p class="letter">May it bring you peaceful days, beautiful surprises, new achievements, lots of reasons to smile, and the courage to chase everything your heart hopes for. You deserve a year full of good things. ❤️</p></section>
 </main><footer class="footer">A tiny universe, made with care<strong>Here's to us &amp; a beautiful 2027 ✨</strong></footer></div>
+  <audio id="backgroundMusic" loop preload="auto">
+  <source src="./Dilruba Dilnasheen Song Download.mp3" type="audio/mpeg">
+</audio>
 <script>
-const btn=document.getElementById('open');btn.addEventListener('click',()=>{['letter','promise','wish'].forEach((id,i)=>{const el=document.getElementById(id);el.classList.remove('hidden');el.classList.add('reveal');el.style.animationDelay=(i*.16)+'s'});btn.textContent='A little wish, just for you ♡';btn.disabled=true;for(let i=0;i<32;i++)setTimeout(petal,i*65)});
+  const music = new Audio("./Dilruba Dilnasheen Song Download.mp3");
+music.loop = true;
+const btn=document.getElementById('open');btn.addEventListener('click',()=>{['letter','promise','wish'].forEach((id,i)=>{const el=document.getElementById(id);el.classList.remove('hidden');el.classList.add('reveal');el.style.animationDelay=(i*.16)+'s'});btn.textContent='A little wish, just for you ♡';btn.disabled=true;music.play().catch(error => {
+  console.log("Music playback could not start:", error);
+});for(let i=0;i<32;i++)setTimeout(petal,i*65)});
 function petal(){const p=document.createElement('div');p.className='petal';p.textContent=['✿','❀','♡','✧'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*18)+'px';p.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),11000)}
 const c=document.getElementById('stars'),ctx=c.getContext('2d');let dots=[];function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);dots=Array.from({length:95},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.4+.3,a:Math.random()*.65+.15}))}
 function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);dots.forEach(d=>{ctx.globalAlpha=d.a*(.65+.35*Math.sin(Date.now()/900+d.x));ctx.fillStyle='#ffe5ef';ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}addEventListener('resize',resize);resize();draw();
