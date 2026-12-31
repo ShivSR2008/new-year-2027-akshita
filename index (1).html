@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#180d20">
+<title>Happy New Year 2027, Akshita Ji ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{--bg:#180d20;--pink:#f6a9c8;--gold:#f6d89a;--cream:#fff3e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 0%,#542544 0%,#28152f 38%,var(--bg) 78%);min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;opacity:.65;z-index:0}.wrap{position:relative;z-index:1;max-width:850px;margin:auto;padding:28px 20px 80px}
+nav{display:flex;justify-content:space-between;align-items:center;color:#f8c9da;font-size:12px;letter-spacing:2px;text-transform:uppercase}.mark{color:var(--gold)}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:50px 8px 30px}
+.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:11px;margin-bottom:20px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(48px,10vw,88px);line-height:1.03;font-weight:500;margin:0;color:#fff0f5}
+h1 em{color:var(--pink);font-weight:500}.year{font-family:'Playfair Display',serif;color:var(--gold);font-size:clamp(42px,8vw,70px);letter-spacing:9px;margin:12px 0 22px}
+.intro{max-width:480px;color:#e8cbd8;line-height:1.8;font-size:15px}
+button{border:1px solid #e8a9c4;background:linear-gradient(120deg,#e99aba,#f5c9d5);color:#35182a;padding:14px 25px;border-radius:40px;font:600 13px 'DM Sans';cursor:pointer;box-shadow:0 8px 35px #e99aba30;margin-top:25px;transition:.25s}button:hover{transform:translateY(-3px)}
+.flower{font-size:58px;margin:24px 0 0;filter:drop-shadow(0 0 22px #f4a5c766);animation:bloom 4s ease-in-out infinite alternate}@keyframes bloom{to{transform:scale(1.13) rotate(7deg)}}
+.section{margin:25px auto 0;padding:38px clamp(22px,6vw,54px);border:1px solid #f3b8d126;border-radius:24px;background:linear-gradient(145deg,#ffffff0c,#ffffff04);backdrop-filter:blur(8px);box-shadow:0 18px 65px #08030d30}
+.kicker{text-transform:uppercase;color:var(--gold);letter-spacing:3px;font-size:10px;text-align:center;margin-bottom:14px}
+h2{font:500 clamp(29px,6vw,43px) 'Playfair Display',serif;text-align:center;margin:0 0 22px;color:#ffe8ef}
+.letter{font:italic 19px/1.9 'Playfair Display',serif;color:#f5dce6;text-align:center}
+.sign{font:italic 20px 'Playfair Display',serif;color:var(--gold);text-align:right;margin-top:25px}
+.promise{display:grid;gap:13px;margin-top:20px}.promise div{padding:14px 17px;border-radius:14px;background:#f4b6d10c;color:#f5dce6;text-align:center;border:1px solid #f4b6d11a}
+.promise span{color:var(--pink);margin-right:8px}
+.footer{text-align:center;padding:55px 10px 10px;color:#cba9b9;font-size:12px;letter-spacing:1px}.footer strong{display:block;font:italic 27px 'Playfair Display';color:var(--pink);margin-top:12px}
+.hidden{display:none}.reveal{animation:rise .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.petal{position:fixed;top:-30px;z-index:2;pointer-events:none;color:#f6a9c8;animation:fall linear forwards;opacity:.75}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:520px){nav{font-size:10px}.section{padding:30px 21px}.letter{font-size:17px}}
+</style></head>
+<body><canvas id="stars"></canvas><div class="wrap">
+<nav><span>✦ A little something</span><span class="mark">For Akshita Ji</span></nav>
+<main><section class="hero"><div class="eyebrow">A new chapter begins</div><h1>Happy New Year,<br><em>Akshita Ji</em></h1><div class="year">2027</div>
+<p class="intro">A little page, a little sparkle, and a whole lot of good wishes — made just for you.</p><div class="flower">🌷</div>
+<button id="open">Open your little surprise ✨</button></section>
+<section id="letter" class="section hidden"><div class="kicker">A note from me to you</div><h2>Dear Akshita Ji,</h2>
+<p class="letter">I wanted to be the first to wish you this year, because my 2027 starts with you. Thank you for making 2026 so happy. Loving and thinking of you is my favourite thing in the world. In 2027, I just want more of us: me right next to you.</p><div class="sign">— Shivam ♡</div></section>
+<section id="promise" class="section hidden"><div class="kicker">A little promise for 2027</div><h2>Always, in the little things</h2><div class="promise">
+<div><span>✧</span> I promise to support you and respect you.</div><div><span>✧</span> I promise to listen to you, always.</div><div><span>✧</span> I promise to keep encouraging you to believe in yourself.</div><div><span>✧</span> I promise to believe in you, even on the days you find it difficult.</div></div></section>
+<section id="wish" class="section hidden"><div class="kicker">My wish for you</div><h2>May 2027 be gentle with you.</h2><p class="letter">May it bring you peaceful days, beautiful surprises, new achievements, lots of reasons to smile, and the courage to chase everything your heart hopes for. You deserve a year full of good things. ❤️</p></section>
+</main><footer class="footer">A tiny universe, made with care<strong>Here's to us &amp; a beautiful 2027 ✨</strong></footer></div>
+<script>
+const btn=document.getElementById('open');btn.addEventListener('click',()=>{['letter','promise','wish'].forEach((id,i)=>{const el=document.getElementById(id);el.classList.remove('hidden');el.classList.add('reveal');el.style.animationDelay=(i*.16)+'s'});btn.textContent='A little wish, just for you ♡';btn.disabled=true;for(let i=0;i<32;i++)setTimeout(petal,i*65)});
+function petal(){const p=document.createElement('div');p.className='petal';p.textContent=['✿','❀','♡','✧'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*18)+'px';p.style.animationDuration=(5+Math.random()*5)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),11000)}
+const c=document.getElementById('stars'),ctx=c.getContext('2d');let dots=[];function resize(){c.width=innerWidth*devicePixelRatio;c.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);dots=Array.from({length:95},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.4+.3,a:Math.random()*.65+.15}))}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);dots.forEach(d=>{ctx.globalAlpha=d.a*(.65+.35*Math.sin(Date.now()/900+d.x));ctx.fillStyle='#ffe5ef';ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}addEventListener('resize',resize);resize();draw();
+</script></body></html>
