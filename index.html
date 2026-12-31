@@ -41,10 +41,10 @@ h2{font:500 clamp(29px,6vw,43px) 'Playfair Display',serif;text-align:center;marg
 <section id="wish" class="section hidden"><div class="kicker">My wish for you</div><h2>May 2027 be gentle with you.</h2><p class="letter">May it bring you peaceful days, beautiful surprises, new achievements, lots of reasons to smile, and the courage to chase everything your heart hopes for. You deserve a year full of good things. ❤️</p></section>
 </main><footer class="footer">A tiny universe, made with care<strong>Here's to us &amp; a beautiful 2027 ✨</strong></footer></div>
   <audio id="backgroundMusic" loop preload="auto">
-  <source src="./Dilruba Dilnasheen Song Download.mp3" type="audio/mpeg">
+  <source src="./Dilruba Dilnasheen Song.mp3" type="audio/mpeg">
 </audio>
 <script>
-  const music = new Audio("./Dilruba Dilnasheen Song Download.mp3");
+  const music = new Audio("./Dilruba Dilnasheen Song.mp3");
 music.loop = true;
 const btn=document.getElementById('open');btn.addEventListener('click',()=>{['letter','promise','wish'].forEach((id,i)=>{const el=document.getElementById(id);el.classList.remove('hidden');el.classList.add('reveal');el.style.animationDelay=(i*.16)+'s'});btn.textContent='A little wish, just for you ♡';btn.disabled=true;music.play().catch(error => {
   console.log("Music playback could not start:", error);
